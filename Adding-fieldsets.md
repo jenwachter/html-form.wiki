@@ -1,4 +1,4 @@
-To break up the form into sections, you may want to add fieldsets. Fieldsets can be added only to the Form object.
+To break up the form into sections, you may want to add fieldsets. Fieldsets can be added only to the `Form` object.
 
 ```php
 $fieldset = $form->addFieldset($legend, $args);
