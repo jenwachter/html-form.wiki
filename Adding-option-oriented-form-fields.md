@@ -1,4 +1,4 @@
-Option-oriented fields — select boxes, radio buttons, and checkboxes — can be added to Form and Fieldset elements.
+Option-oriented fields — select boxes, radio buttons, and checkboxes — can be added to `Form` and `Fieldset` elements.
 
 ```php
 $form->addSelect($name, $label, $options, $args)
