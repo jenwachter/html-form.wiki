@@ -1,4 +1,4 @@
-To start creating an html form, you must first create an instance of the Form object. This object can be instantiated with a variety of different configuration options.
+To start creating an html form, you must first create an instance of the `Form` object. This object can be instantiated with a variety of different configuration options.
 ```php
 $config = array(
     "method" => "post",
