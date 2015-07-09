@@ -24,7 +24,7 @@ $form->addHidden($name, $label, $args)
 * **$args** (array) Optional. Associative array of additional options to pass to the element. Options are:
     * **defaultValue** (string) Default value of the field.
     * **requiredSymbol** (string) "Required" symbol for this element. Default: "*"
-    * **beforeElement** (string_ HTML to be displayed before this form element.
+    * **beforeElement** (string) HTML to be displayed before this form element.
     * **afterElement** (string) HTML to be displayed before this form element.
     * **attr** (array) Associative array of additional attributes (array("attribute" => "value")) that will be included in this element's tag
     * **required** (boolean) Is this form field required to be completed? Default: false
