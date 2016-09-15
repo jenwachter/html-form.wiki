@@ -7,7 +7,7 @@
 * [Textboxes](https://github.com/jenwachter/html-form/wiki/Adding-text-boxes)
 * [Option fields](https://github.com/jenwachter/html-form/wiki/Adding-option-oriented-form-fields)
 * [Bits of HTML](https://github.com/jenwachter/html-form/wiki/Adding-bits-of-HTML)
-* [Honey pot](https://github.com/jenwachter/html-form/wiki/Adding-a-honeypot)
+* [Honeypot](https://github.com/jenwachter/html-form/wiki/Adding-a-honeypot)
 * [Buttons](https://github.com/jenwachter/html-form/wiki/Adding-buttons)
 * [Rendering the form](https://github.com/jenwachter/html-form/wiki/_new?wiki%5Bname%5D=_Sidebar)
 
