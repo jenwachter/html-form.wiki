@@ -9,7 +9,7 @@
 * [Bits of HTML](https://github.com/jenwachter/html-form/wiki/Adding-bits-of-HTML)
 * [Honeypot](https://github.com/jenwachter/html-form/wiki/Adding-a-honeypot)
 * [Buttons](https://github.com/jenwachter/html-form/wiki/Adding-buttons)
-* [Rendering the form](https://github.com/jenwachter/html-form/wiki/_new?wiki%5Bname%5D=_Sidebar)
+* [Rendering the form](https://github.com/jenwachter/html-form/wiki/Rendering-the-Form)
 
 ### VALIDATION
 * [Adding validation](https://github.com/jenwachter/html-form/wiki/Adding-Validation)
