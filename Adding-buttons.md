@@ -12,4 +12,4 @@ $form->addSubmit($name, $buttonText, $args);
 * **$args** (array) Optional. Associative array of additional options to pass to the element. Options are:
     * **beforeElement** (string_ HTML to be displayed before this form element.
     * **afterElement** (string) HTML to be displayed before this form element.
-    * **attr** (array) Associative array of additional attributes (array("attribute" => "value")) that will be included in this element's tag
+    * **attr** (array) Associative array of additional attributes (`["attribute" => "value"]`) that will be included in this element's tag
