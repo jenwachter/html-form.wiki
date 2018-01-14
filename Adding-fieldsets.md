@@ -6,4 +6,4 @@ $fieldset = $form->addFieldset($legend, $args);
 
 ## Parameters
 * **$legend** (string) Required. Title of the fieldset.
-* **$attr** (array) Optional. Associative array of additional attributes (array("attribute" => "value")) that will be included in this element's tag
+* **$attr** (array) Optional. Associative array of additional attributes (`["attribute" => "value"]`) that will be included in this element's tag
