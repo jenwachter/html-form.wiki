@@ -8,9 +8,7 @@ Certain datatypes (number, range, email, url) are automatically validated. For e
 If the datatype you need to validate is not included with this library, you can [submit an issue](https://github.com/jenwachter/html-form/issues/new) or create your own validation with a regular expression. Any field can be validated with a regexp by passing `"pattern" => "/YourRegexPattern/"` as an element in the $args array:
 
 ```php
-$form->addTextbox("age", "Age", array(
-    "pattern" => "\d{1,3}"
-));
+$form->addTextbox("age", "Age", ['pattern' => '\d{1,3}']);
 ```
 
 
@@ -19,9 +17,7 @@ $form->addTextbox("age", "Age", array(
 Any field can be required by passing `"required" => true` as an element in the $args array:
 
 ```php
-$form->addTextbox("firstName", "First Name", array(
-    "required" => true
-));
+$form->addTextbox("firstName", "First Name", ['required' => true]);
 ```
 
 
