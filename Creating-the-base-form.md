@@ -15,6 +15,6 @@ $form = new \HtmlForm\Form($config);
 * **action** (string) Optional. Value of HTML form "action" attribute. Default: URL of current page plus any existing query string.
 * **id** (string) Optional. Value of "id" attribute assigned to the form and used to store post values in a user session. Default: "hfc"
 * **repopulate** (bool) Optional. Whether the form will repopulate values upon failed submission or page reload. Sessions are required to be enabled. Default: true
-* **attr** (array) Optional. Associative array of additional attributes (['attribute' => 'value']) that will be included in the <form> tag. Default: []
+* **attr** (array) Optional. Associative array of additional attributes (`['attribute' => 'value']`) that will be included in the <form> tag. Default: []
 * **beforeElement** (string) Optional. HTML to be displayed before each form element. Default: ''
 * **afterElement** (string) Optional. HTML to be displayed after each form element. Default: ''
